@@ -1,2 +1,2 @@
 # mini-project
-small scale webstie only using html &amp; css.
+small scale webstie only using HTML &amp; CSS.
